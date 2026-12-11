@@ -727,6 +727,29 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .crew-band .crew-ph.ph{display:block;background:rgba(255,255,255,.18)}
 .hire-mail{display:inline-block;margin-top:6px;font-family:var(--f-display);font-size:clamp(1.3rem,2.2vw,1.7rem);font-weight:600;color:var(--moss);word-break:break-word}
 
+/* About: careers */
+.cw-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.cw-h{font-family:var(--f-display);font-size:1.6rem;margin:0}
+.cw-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cw-item{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.cw-item .ico{flex:none}
+.cw-item h4{margin:0 0 4px;font-size:1.08rem}
+.cw-item p{margin:0;color:var(--muted)}
+.cw-panel{background:#1F3A27;color:#F4F2EA;border-radius:16px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:16px;scroll-margin-top:90px}
+.cw-panel h3{color:#fff;font-family:var(--f-display);font-size:1.7rem;margin:0}
+.cw-panel p{margin:0}
+.cw-job{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:16px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:rgba(255,255,255,.07);color:#fff;text-decoration:none;transition:background .15s}
+.cw-job:hover{background:rgba(255,255,255,.14)}
+.cw-job b{font-size:1.1rem}
+.cw-job span{color:#DDE6D2}
+.cw-job .cw-more{font-size:.85rem;font-weight:600;color:#C9E39A}
+.cw-btns{justify-content:center;gap:12px}
+.btn.cw-mail{background:transparent;border-color:#F4F2EA;color:#F4F2EA}
+.btn.cw-mail:hover{background:#F4F2EA;color:#1F3A27}
+.cw-note{text-align:center;color:#DDE6D2;font-size:.95rem}
+.cw-note:last-child{font-weight:700;color:#fff;user-select:all}
+@media (max-width:860px){.cw-grid{grid-template-columns:1fr}}
+
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:max(16px,env(safe-area-inset-left,0px))}
