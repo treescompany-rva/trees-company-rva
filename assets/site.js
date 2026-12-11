@@ -31,8 +31,8 @@ const PATHS = {"home": "/", "services": "/services/", "planting": "/services/tre
     };
     draw(); onPick(cur);
   }
-  const eds = [['[Month] in RVA','Seasonal Richmond scene'],['[Month] in RVA','James River nature scene'],['[Month] in RVA','Fall canopy over a Richmond street'],['[Month] in RVA','Winter pruning in a backyard'],['[Month] in RVA','Spring blooms along the James'],['[Month] in RVA','Summer harvest from a food forest'],['[Month] in RVA','Belle Isle in seasonal color'],['[Month] in RVA','Frost on a native meadow']];
-  if ($('[data-jr-grid]')) $('[data-jr-grid]').innerHTML = eds.map(e => `<a class="card" href="${PATHS.almanac}">${ph('r43','Photo',e[1])}<div class="card-b"><p class="meta">The Richmond Almanac · [Month Year]</p><h3>${esc(e[0])}</h3></div></a>`).join('');
+  const eds = [['[Month] in RVA','The James River and a railroad trestle on a bright day','alm-river-trestle'],['[Month] in RVA','A street maple in brilliant red fall color','alm-red-maple'],['[Month] in RVA','Looking up through a tall forest canopy in early fall','alm-canopy-up'],['[Month] in RVA','Golden beech leaves against a pale sky','alm-gold-beech'],['[Month] in RVA','A forested valley in full fall color','alm-valley'],['[Month] in RVA','Close-up of red maple leaves against blue sky','alm-red-leaves'],['[Month] in RVA','A woodland trail past a mossy boulder in fall','alm-forest-boulder'],['[Month] in RVA','Young beech trees in fall color along a paved trail','alm-beech-trail']];
+  if ($('[data-jr-grid]')) $('[data-jr-grid]').innerHTML = eds.map(e => `<a class="card" href="${PATHS.almanac}"><img class="photo r43" src="/img/${e[2]}.webp" alt="${esc(e[1])}" width="900" height="675" loading="lazy"><div class="card-b"><p class="meta">The Richmond Almanac · [Month Year]</p><h3>${esc(e[0])}</h3></div></a>`).join('');
 
   /* ---------- Before / after ---------- */
   $$('[data-ba]').forEach(ba => {
