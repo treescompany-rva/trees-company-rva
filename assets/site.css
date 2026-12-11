@@ -713,7 +713,7 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 
 /* About: RTB proof points inside the story, crew quote carousel, hiring email */
 .rtb-wrap{display:flex;flex-direction:column;gap:12px;margin-top:8px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:90px}
-.rtb-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 32px}
+.rtb-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px 32px}
 .rtb-list li{display:flex;flex-direction:column;gap:2px}
 .rtb-list a{color:var(--moss);font-weight:700;text-decoration:none}
 .rtb-list a:hover{text-decoration:underline}
