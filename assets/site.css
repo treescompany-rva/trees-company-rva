@@ -750,6 +750,8 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .cw-note:last-child{font-weight:700;color:#fff;user-select:all}
 @media (max-width:860px){.cw-grid{grid-template-columns:1fr}}
 
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:max(16px,env(safe-area-inset-left,0px))}
