@@ -711,6 +711,22 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 
 .cares-4{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(20px,3vw,36px)}
 
+/* About: RTB proof points inside the story, crew quote carousel, hiring email */
+.rtb-wrap{display:flex;flex-direction:column;gap:12px;margin-top:8px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:90px}
+.rtb-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 32px}
+.rtb-list li{display:flex;flex-direction:column;gap:2px}
+.rtb-list a{color:var(--moss);font-weight:700;text-decoration:none}
+.rtb-list a:hover{text-decoration:underline}
+.rtb-list .muted{font-size:.92rem}
+.crew-band{background:#1F3A27;color:#F4F2EA;padding-block:clamp(56px,8vw,96px)}
+.crew-band .q-head .eyebrow{color:#C9E39A}
+.crew-band .q-head h2{color:#fff}
+.crew-band .q-slide blockquote{font-size:clamp(1.4rem,2.8vw,2.1rem)}
+.crew-band figcaption{flex-direction:row!important;gap:12px!important}
+.crew-band .crew-ph{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.crew-band .crew-ph.ph{display:block;background:rgba(255,255,255,.18)}
+.hire-mail{display:inline-block;margin-top:6px;font-family:var(--f-display);font-size:clamp(1.3rem,2.2vw,1.7rem);font-weight:600;color:var(--moss);word-break:break-word}
+
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:max(16px,env(safe-area-inset-left,0px))}
