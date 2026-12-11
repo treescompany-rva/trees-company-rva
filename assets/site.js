@@ -18,7 +18,7 @@ const PATHS = {"home": "/", "services": "/services/", "planting": "/services/tre
 
 
 
-  const team = [['Stefin Pasternak','Founder &amp; owner',null,'Stefin grew up in the Redwoods of Northern California. He holds a BA from UVA, a master’s from the High Tech High Graduate School of Education and a Permaculture Design Certificate from Oregon State University, with more than a decade of experience stewarding trees and ecosystems. He lives in Richmond’s Randolph neighborhood with his wife and two sons.'],['Ben K.','[Role]','team-ben-k'],['Ben E.','[Role]','team-ben-e'],['Joe','[Role]']];
+  const team = [['Stefin Pasternak','Founder &amp; owner',null,'Stefin grew up in the Redwoods of Northern California. He holds a BA from UVA, a master’s from the High Tech High Graduate School of Education and a Permaculture Design Certificate from Oregon State University, with more than a decade of experience stewarding trees and ecosystems. He lives in Richmond’s Randolph neighborhood with his wife and two sons.'],['Krum','[Role]','team-ben-k'],['Eddy','[Role]','team-ben-e'],['Joe','[Role]']];
   if ($('[data-team]')) $('[data-team]').innerHTML = team.map(([n, r, img, bio]) =>
     `<div class="stack" style="gap:8px">${img ? `<img class="photo r45" src="/img/${img}.webp" alt="${esc(n)}" width="800" height="1000" loading="lazy">` : `<div class="ph r45"><span class="tag">Photo</span>Outdoor headshot of ${esc(n.split(' ')[0])} in gear, natural light, same framing for everyone</div>`}<h3 style="margin-top:6px">${esc(n)}</h3><p class="meta">${r}</p><p class="muted" style="font-size:.92rem">${bio || '[2–3 sentence bio: background and what they love about the work.]'}</p>${bio ? '' : '<p style="font-size:.88rem"><b>Favorite tree:</b> [optional]</p>'}</div>`).join('');
 
