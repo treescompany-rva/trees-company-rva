@@ -709,6 +709,8 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .acc-group > .acc-sub{margin:-6px 0 2px;font-size:.92rem}
 .svc-groups > .acc-group + .acc-group{margin-top:12px}
 
+.cares-4{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(20px,3vw,36px)}
+
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:max(16px,env(safe-area-inset-left,0px))}
