@@ -686,14 +686,15 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .eco-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .eco-tile{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;isolation:isolate;scroll-margin-top:90px}
 .eco-tile .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .5s ease}
-.eco-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:24px;color:#fff;background:linear-gradient(180deg,rgba(24,19,14,0) 15%,rgba(24,19,14,.85) 100%);opacity:0;transition:opacity .3s ease}
-.eco-ov h3{color:#fff;font-family:var(--f-display);font-size:clamp(1.8rem,2.3vw,2.1rem);line-height:1.08;margin:0}
-.eco-ov ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.eco-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:24px;color:#fff;background:linear-gradient(180deg,rgba(24,19,14,0) 45%,rgba(24,19,14,.7) 100%);transition:background .3s ease}
+.eco-ov h3{color:#fff;font-family:var(--f-display);font-size:clamp(1.8rem,2.3vw,2.1rem);line-height:1.08;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.eco-ov ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .25s ease,margin .3s ease}
 .eco-ov a{color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none}
 .eco-ov a:hover,.eco-ov a:focus-visible{text-decoration:underline;text-underline-offset:4px}
-.eco-tile:hover .eco-ov,.eco-tile:focus-within .eco-ov{opacity:1}
+.eco-tile:hover .eco-ov,.eco-tile:focus-within .eco-ov{background:linear-gradient(180deg,rgba(24,19,14,.1) 0%,rgba(24,19,14,.85) 100%)}
+.eco-tile:hover .eco-ov ul,.eco-tile:focus-within .eco-ov ul{max-height:260px;opacity:1;margin-top:12px}
 .eco-tile:hover .photo{transform:scale(1.04)}
-@media (hover:none){.eco-ov{opacity:1}}
+@media (hover:none){.eco-ov{background:linear-gradient(180deg,rgba(24,19,14,.05) 0%,rgba(24,19,14,.8) 100%)}.eco-ov ul{max-height:none;opacity:1;margin-top:12px}}
 @media (max-width:980px){.eco-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:460px){.eco-tiles{grid-template-columns:1fr}.eco-tile{aspect-ratio:4/3}}
 /* Homepage: what we care about */
