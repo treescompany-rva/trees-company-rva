@@ -705,6 +705,8 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .care-links{font-weight:600;font-size:.95rem;line-height:1.9}
 .care-links a{color:var(--moss)}
 
+.eco-top .eco-intro{margin-bottom:0}
+
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:max(16px,env(safe-area-inset-left,0px))}
