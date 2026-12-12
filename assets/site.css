@@ -794,7 +794,7 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 }
 
 /* Service page flow v2 */
-.svc-appr-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.svc-appr-in{max-width:820px}
 .svc-appr-in h2{font-size:clamp(2rem,3.6vw,2.8rem)}
 .svc-appr-in p:not(.eyebrow){font-size:1.1rem;margin:0}
 .svc-appr-in .photo{aspect-ratio:4/3;border-radius:16px}
