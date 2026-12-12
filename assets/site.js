@@ -112,7 +112,7 @@ const PATHS = {"home": "/", "services": "/services/", "planting": "/services/tre
     });
   }
   const th = $('[data-thanks]');
-  if (th){ try { const n = sessionStorage.getItem('tc-name'), sv = sessionStorage.getItem('tc-svc'); if (n) th.textContent = `Thanks, ${n}. We’ll reply within [X business days] about ${sv || 'your project'}.`; } catch (err) {} }
+  if (th){ try { const n = sessionStorage.getItem('tc-name'), sv = sessionStorage.getItem('tc-svc'); if (n) th.textContent = `Thanks, ${n}. We’ll be in touch soon about ${sv || 'your project'}.`; } catch (err) {} }
 })();
 
 /* Testimonials slideshow */
