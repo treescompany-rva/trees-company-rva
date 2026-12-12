@@ -641,31 +641,7 @@ a.diff-item:hover .arr{transform:translateX(3px)}
 @media (prefers-reduced-motion:reduce){.rating-badge{transition:none}}
 
 /* Review feedback button (prototype only) */
-.fb-btn{position:fixed;z-index:55;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 14px;border:0;border-radius:999px;background:#1F3A27;color:#F6F1E4;font:700 .95rem var(--f-body);cursor:pointer;box-shadow:0 10px 24px -6px rgba(0,0,0,.4)}
-.fb-btn svg{width:20px;height:20px}
-.fb-btn:hover{background:#2A4D34}
-.fb-btn:focus-visible{outline:3px solid #C9E39A;outline-offset:3px}
-.fb-panel{position:fixed;z-index:56;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 32px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:calc(var(--r) * 2);padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 48px -16px rgba(0,0,0,.45)}
-.fb-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.fb-x{width:40px;height:40px;border:0;background:transparent;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--ink);border-radius:50%}
-.fb-x:hover{background:var(--moss-tint)}
-.fb-page{font-size:.88rem;margin-top:-6px}
-.fb-lbl{font-weight:600;font-size:.92rem}
-.fb-panel textarea{width:100%;font:16px/1.45 var(--f-body);padding:10px 12px;border:1.5px solid var(--line);border-radius:var(--r);background:#fff;color:var(--ink);resize:vertical}
-.fb-panel textarea:focus{outline:3px solid var(--moss);outline-offset:1px;border-color:var(--moss)}
-.fb-panel .btn{align-self:flex-start}
-.fb-status{font-weight:600;font-size:.9rem;color:var(--moss);min-height:1.2em;margin:0}
-.fb-note{font-size:.8rem}
-@media (max-width:480px){.fb-btn span{display:none}.fb-btn{width:52px;padding:0;justify-content:center}}
 
-.fb-tip{position:fixed;z-index:57;left:50%;transform:translateX(-50%);top:calc(84px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:8px 8px 8px 18px;background:#1F3A27;color:#F6F1E4;border-radius:999px;font-weight:600;font-size:.92rem;box-shadow:0 10px 24px -6px rgba(0,0,0,.4)}
-.fb-tip button{min-height:36px;padding:0 14px;border:0;border-radius:999px;background:#F6F1E4;color:#1F3A27;font:700 .88rem var(--f-body);cursor:pointer;flex:none}
-.fb-picking [data-view],.fb-picking header.hdr,.fb-picking footer{cursor:crosshair}
-.fb-picking [data-view] *,.fb-picking header.hdr *,.fb-picking footer *{cursor:crosshair!important}
-.fb-hl{outline:3px solid #E0A526!important;outline-offset:3px;border-radius:4px}
-.fb-spot{font-size:.88rem;font-weight:600;margin:-4px 0 0}
-.fb-btn[aria-pressed="true"]{background:#E0A526;color:#1F1A12}
-@media (max-width:480px){.fb-btn[aria-pressed="true"] span{display:inline}.fb-btn[aria-pressed="true"]{width:auto;padding:0 16px}}
 /* Subheads: Montserrat Bold (Brandon Grotesque stand-in) */
 h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:700;letter-spacing:-.01em}
 
