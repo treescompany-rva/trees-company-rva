@@ -157,3 +157,22 @@ const PATHS = {"home": "/", "services": "/services/", "planting": "/services/tre
   v.muted = true;
   const p = v.play(); if (p && p.catch) p.catch(() => {});
 })();
+
+(function(){
+  /* Header videos: the still frame shows first; the clip starts after the page has loaded,
+     at phone size on small screens, and never on slow connections, data saver or reduced motion. */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const c = navigator.connection || {};
+  const slow = c.saveData || /(^|-)2g|3g/.test(c.effectiveType || '');
+  if (reduce || slow) return;
+  let ready = false;
+  const start = () => { if (!ready) return; document.querySelectorAll('video[data-src]').forEach(v => {
+    if (v.dataset.loaded || v.closest('[hidden]')) return;
+    v.dataset.loaded = '1'; v.muted = true;
+    v.src = (innerWidth <= 700 && v.dataset.srcSm) ? v.dataset.srcSm : v.dataset.src;
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+  }); };
+  const go = () => setTimeout(() => { ready = true; start(); }, 150);
+  if (document.readyState === 'complete') go(); else addEventListener('load', go);
+  addEventListener('hashchange', () => setTimeout(start, 50));
+})();
