@@ -784,6 +784,10 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .rel-row-in a{color:var(--moss);font-weight:700;text-decoration:none}
 .rel-row-in a:hover{text-decoration:underline}
 @media (max-width:820px){.svc-appr-in{grid-template-columns:1fr}}
+.arbo{display:flex;flex-direction:column;gap:10px;min-width:0}
+.arbo-frame{display:block;width:100%;max-width:650px;height:900px;border:0;border-radius:calc(var(--r) * 2);background:var(--surface)}
+@media (max-width:700px){.arbo-frame{height:1150px}}
+.arbo-alt{font-size:.9rem}
 
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}

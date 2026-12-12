@@ -85,45 +85,10 @@
     <h1>Request a Quote or Contact Us</h1>
     <p class="lede">Tell us about your trees or land, or just ask a question. We serve Greater Richmond, Virginia, and the form takes about 2 minutes.</p>
     <div class="layout" style="margin-top:20px">
-      <form class="formbox main" id="quote-form" novalidate>
-        <fieldset>
-          <legend>About you</legend>
-          <div class="fgrid">
-            <div><label for="q-name">Full name</label><input class="in" id="q-name" autocomplete="name" required></div>
-            <div><label for="q-phone">Phone</label><input class="in" id="q-phone" type="tel" autocomplete="tel" required></div>
-            <div><label for="q-email">Email</label><input class="in" id="q-email" type="email" autocomplete="email" required></div>
-            <div><label for="q-contact">Preferred contact</label><select class="in" id="q-contact"><option>Phone call</option><option>Text</option><option>Email</option></select></div>
-            <div class="full"><label for="q-addr">Property address</label><input class="in" id="q-addr" autocomplete="street-address" required></div>
-            <div><label for="q-zip">ZIP code</label><input class="in" id="q-zip" inputmode="numeric" autocomplete="postal-code"></div>
-            <div><label for="q-hood">Neighborhood <span class="opt">(optional)</span></label><input class="in" id="q-hood" placeholder="e.g. The Fan"></div>
-          </div>
-        </fieldset>
-        <fieldset class="div">
-          <legend>The job</legend>
-          <div><label for="q-svc">Service</label>
-            <select class="in" id="q-svc" required>
-              <option value="">Choose a service…</option>
-              <optgroup label="Tree &amp; land care"><option>Seasonal Care Package</option><option>Planning &amp; Planting</option><option>Pruning &amp; Maintenance</option><option>Tree Removal</option><option>Creative Wood Reuse</option><option>Regeneration</option><option>Storm Cleanup Services</option><option>Tree Health Care</option><option>Risk Assessment</option><option>Invasive Plant Removal</option><option>Soil Testing &amp; Care</option><option>Education &amp; Training</option></optgroup>
-              <optgroup label="Food Forests"><option>Food Forest Phase 1: Planning</option><option>Food Forest Phase 2: Emergence</option><option>Food Forest Phase 3: Succession &amp; Evolution</option></optgroup>
-              <option>Not sure, help me decide</option>
-              <option>Just a question</option>
-            </select></div>
-          <div><label for="q-desc">Tell us what’s going on</label><textarea class="in" id="q-desc" placeholder="Number of trees, concerns, access, timing…"></textarea></div>
-          <div><span class="lbl-t">Photos <span class="opt">(optional, helps us quote faster)</span></span>
-            <div class="drop"><label for="q-files" style="margin:0">Add photos of the trees or area</label><input id="q-files" type="file" multiple accept="image/*" style="margin-top:10px;max-width:100%"><p class="muted" style="font-size:.85rem;margin-top:6px" data-files>Up to 5 images</p></div></div>
-        </fieldset>
-        <details class="div" style="border-bottom:0">
-          <summary>Optional details</summary>
-          <div class="fgrid" style="padding-bottom:16px">
-            <div><label for="q-time">Timing</label><select class="in" id="q-time"><option>Flexible</option><option>Within a month</option><option>Urgent or hazard</option></select></div>
-            <div><label for="q-heard">How did you hear about us?</label><select class="in" id="q-heard"><option>Google</option><option>Neighbor or referral</option><option>Instagram</option><option>Newsletter</option><option>Other</option></select></div>
-            <div><label for="q-ref">Referred by <span class="opt">(optional)</span></label><input class="in" id="q-ref"></div>
-            <label class="chk plain full" for="q-plan"><input type="checkbox" id="q-plan"><span>I’m interested in an interest-free payment plan</span></label>
-            <label class="chk plain full" for="q-nbr"><input type="checkbox" id="q-nbr"><span>I live in Church Hill (neighbor discount)</span></label>
-          </div>
-        </details>
-        <div class="stack"><button class="btn" type="submit" style="align-self:flex-start">Request my free quote</button><p class="err" data-qerr role="alert"></p></div>
-      </form>
+      <div class="main arbo">
+        <iframe class="arbo-frame" src="https://treescompany.arbostar.com/requests/lead-form/iframe" title="Request a free quote form" loading="lazy"></iframe>
+        <p class="muted arbo-alt">Form not loading? <a href="https://treescompany.arbostar.com/requests/lead-form/iframe" target="_blank" rel="noopener">Open it in a new tab</a>, or call (804) 215-6916.</p>
+      </div>
       <div class="aside">
         <div class="box"><h2 class="h3">What happens next</h2>
           <div class="steps" style="grid-template-columns:1fr;gap:16px">
