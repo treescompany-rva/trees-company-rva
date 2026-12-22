@@ -662,15 +662,13 @@ h3,.h3,.acc-t b,.svc-link-t,.fact b,.qlink{font-family:var(--f-sub);font-weight:
 .eco-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .eco-tile{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;isolation:isolate;scroll-margin-top:90px}
 .eco-tile .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .5s ease}
-.eco-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:24px;color:#fff;background:linear-gradient(180deg,rgba(24,19,14,0) 45%,rgba(24,19,14,.7) 100%);transition:background .3s ease}
+.eco-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:24px;color:#fff;background:linear-gradient(180deg,rgba(24,19,14,.05) 0%,rgba(24,19,14,.82) 100%);transition:background .3s ease}
 .eco-ov h3{color:#fff;font-family:var(--f-display);font-size:clamp(1.8rem,2.3vw,2.1rem);line-height:1.08;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.3)}
-.eco-ov ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .25s ease,margin .3s ease}
+.eco-ov ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
 .eco-ov a{color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none}
 .eco-ov a:hover,.eco-ov a:focus-visible{text-decoration:underline;text-underline-offset:4px}
-.eco-tile:hover .eco-ov,.eco-tile:focus-within .eco-ov{background:linear-gradient(180deg,rgba(24,19,14,.1) 0%,rgba(24,19,14,.85) 100%)}
-.eco-tile:hover .eco-ov ul,.eco-tile:focus-within .eco-ov ul{max-height:260px;opacity:1;margin-top:12px}
+.eco-tile:hover .eco-ov,.eco-tile:focus-within .eco-ov{background:linear-gradient(180deg,rgba(24,19,14,.12) 0%,rgba(24,19,14,.88) 100%)}
 .eco-tile:hover .photo{transform:scale(1.04)}
-@media (hover:none){.eco-ov{background:linear-gradient(180deg,rgba(24,19,14,.05) 0%,rgba(24,19,14,.8) 100%)}.eco-ov ul{max-height:none;opacity:1;margin-top:12px}}
 @media (max-width:980px){.eco-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:460px){.eco-tiles{grid-template-columns:1fr}.eco-tile{aspect-ratio:4/3}}
 /* Homepage: what we care about */
@@ -801,6 +799,9 @@ a.tel:hover,a.mail:hover{text-decoration-color:currentColor}
 .phone a.tel:hover{text-decoration:underline}
 a.mail{overflow-wrap:anywhere}
 a.tel{white-space:nowrap}
+.hv-svcs{color:#fff;font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.5;max-width:46ch;margin:-6px 0 0;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.hv-svcs a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);text-underline-offset:3px}
+.hv-svcs a:hover{text-decoration-color:#fff}
 
 /* Skip link */
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
