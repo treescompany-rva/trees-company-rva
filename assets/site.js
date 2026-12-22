@@ -176,3 +176,30 @@ const PATHS = {"home": "/", "services": "/services/", "planting": "/services/tre
   if (document.readyState === 'complete') go(); else addEventListener('load', go);
   addEventListener('hashchange', () => setTimeout(start, 50));
 })();
+/* Lead tracking: phone, email and quote clicks -> Google Analytics events */
+(function(){
+  function send(name, params){
+    try {
+      window.dataLayer = window.dataLayer || [];
+      if (typeof window.gtag === 'function') window.gtag('event', name, params);
+      window.dataLayer.push(Object.assign({event: name}, params));
+    } catch(e) {}
+  }
+  function where(el){
+    if (el.closest('footer')) return 'footer';
+    if (el.closest('header, .hdr, .mnav')) return 'header';
+    var sec = el.closest('section[data-view], main, [id]');
+    return (sec && (sec.getAttribute('data-view') || sec.id)) || 'page';
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var base = {link_location: where(a), page_path: location.pathname};
+    if (href.indexOf('tel:') === 0) send('phone_click', Object.assign({link_text: (a.textContent||'').trim().slice(0,60)}, base));
+    else if (href.indexOf('mailto:') === 0) send('email_click', base);
+    else if (/(^|\/)quote\/?(#.*)?$/.test(href) || href === '#quote') send('quote_click', Object.assign({link_text: (a.textContent||'').trim().slice(0,60)}, base));
+    else if (href.indexOf('arbostar.com') !== -1) send('quote_form_open', base);
+  }, true);
+  if (/^\/quote\/?$/.test(location.pathname)) send('quote_page_view', {page_path: location.pathname});
+})();
